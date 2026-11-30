@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tentultala Sarada Computer – Official Information Portal</title>
+<meta name="description" content="Official information portal of Tentultala Sarada Computer: courses, notices, documents, gallery and student services.">
+<meta property="og:title" content="Tentultala Sarada Computer – Information Portal">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&display=swap">
+<style>
+:root{--primary:#0E6B30;--primary-dark:#084D21;--primary-light:#17883F;--accent:#F28C28;--green:#138808;--bg:#F6F8F3;--surface:#fff;--alt:#EDF3EA;--text:#20252B;--text2:#59636E;--muted:#68727C;--border:#D9DEE5;--radius-sm:4px;--radius-md:8px;--shadow-sm:0 2px 8px rgba(0,0,0,.06);--shadow-md:0 8px 20px rgba(0,0,0,.10);--link:#0E6B30}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151C;--surface:#182029;--alt:#1F2833;--text:#E8ECF0;--text2:#B3BCC6;--muted:#97A2AD;--border:#2E3947;--link:#7FD99A;--shadow-sm:0 2px 8px rgba(0,0,0,.4);--shadow-md:0 8px 20px rgba(0,0,0,.5)}}
+:root[data-theme="dark"]{--bg:#10151C;--surface:#182029;--alt:#1F2833;--text:#E8ECF0;--text2:#B3BCC6;--muted:#97A2AD;--border:#2E3947;--link:#7FD99A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:100%;height:100%}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font-family:"Inter","Noto Sans","Noto Sans Bengali",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:1rem}
+html[lang=bn] body{font-family:"Noto Sans Bengali","Inter",sans-serif}
+a{color:var(--link)}img{max-width:100%}
+.container{width:min(92%,1200px);margin-inline:auto}
+.icon{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#000;padding:8px 14px;z-index:100}.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* top bar */
+.topbar{background:var(--primary-dark);color:#fff;font-size:.8125rem}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:42px}
+.topbar ul{display:flex;list-style:none;margin:0;padding:0;overflow-x:auto;white-space:nowrap;align-items:center}
+.topbar li+li{border-left:1px solid rgba(255,255,255,.3);margin-left:12px;padding-left:12px}
+.topbar a,.topbar button{color:#fff;background:none;border:0;font:inherit;cursor:pointer;text-decoration:none;padding:4px}
+.topbar a:hover,.topbar button:hover{text-decoration:underline}
+.topbar [aria-pressed=true]{font-weight:700;color:#FFC27A}
+/* header */
+.header{background:var(--surface);border-bottom:1px solid var(--border)}
+.header .container{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+.brand{display:flex;align-items:center;gap:16px;text-decoration:none;color:var(--text)}
+.emblem{width:68px;height:68px;border:2px dashed var(--primary);border-radius:var(--radius-sm);display:grid;place-items:center;text-align:center;font-size:.5625rem;font-weight:700;color:var(--primary);line-height:1.2;flex:none}
+.brand b{display:block;font-size:1.25rem;line-height:1.2;color:var(--primary)}
+.brand span{font-size:.875rem;color:var(--text2)}
+.tools{display:flex;gap:10px;align-items:center}
+.search{display:flex;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);overflow:hidden}
+.search input{border:0;padding:10px 12px;font:inherit;font-size:.9rem;width:240px;background:transparent;color:var(--text)}
+.search button{border:0;background:none;padding:0 10px;cursor:pointer;color:var(--text2)}
+.search button.go{background:var(--primary);color:#fff}
+.menu-btn{display:none}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:5px;font-weight:600;font-size:.9375rem;text-decoration:none;border:2px solid var(--primary);background:var(--primary);color:#fff;cursor:pointer;transition:all .2s ease}
+.btn:hover{background:var(--primary-dark)}
+.btn.sec{background:var(--surface);color:var(--primary)}.btn.sec:hover{background:var(--primary);color:#fff}
+:root[data-theme="dark"] .btn.sec,:root:not([data-theme="light"]) .btn.sec{color:var(--link)}
+.btn.og{background:var(--accent);border-color:var(--accent);color:#1b1b1b}.btn.og:hover{background:#D9791A;border-color:#D9791A}
+/* nav */
+.nav{background:var(--primary);position:sticky;top:0;z-index:50}
+.nav ul{list-style:none;margin:0;padding:0;display:flex}
+.nav>.container>ul>li{position:relative}
+.nav a,.nav button.dd{display:flex;align-items:center;gap:4px;color:#fff;text-decoration:none;font:600 .875rem/1 inherit;font-family:inherit;padding:18px 16px;background:none;border:0;border-bottom:3px solid transparent;cursor:pointer;text-transform:uppercase;letter-spacing:.02em;transition:all .2s ease}
+.nav a:hover,.nav button.dd:hover,.nav .active{background:var(--primary-light);border-bottom-color:var(--accent)}
+.sub{display:none;position:absolute;top:100%;left:0;min-width:240px;background:var(--surface);border:1px solid var(--border);border-radius:0 0 var(--radius-md) var(--radius-md);box-shadow:var(--shadow-md);padding:8px;flex-direction:column}
+.has-sub.open .sub{display:flex;animation:fade .2s ease}
+.sub a{color:var(--text);text-transform:none;font-weight:500;padding:10px 12px;border:0;border-radius:var(--radius-sm)}
+.sub a:hover{background:var(--alt);border:0}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+/* sections */
+section{padding:72px 0}
+.alt{background:var(--surface);border-block:1px solid var(--border)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px;border-bottom:1px solid var(--border);padding-bottom:12px;position:relative}
+.sh::after{content:"";position:absolute;left:0;bottom:-1px;width:80px;height:3px;background:var(--accent)}
+h1,h2,h3{margin:0;color:var(--primary);line-height:1.2}
+:root[data-theme="dark"] h1,:root[data-theme="dark"] h2,:root[data-theme="dark"] h3{color:var(--link)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(h1,h2,h3){color:var(--link)}}
+h1{font-size:clamp(2rem,4.5vw,3rem);font-weight:700}
+h2{font-size:clamp(1.5rem,3vw,2.125rem);font-weight:700}
+h3{font-size:1.25rem;font-weight:650}
+.more{font-weight:600;font-size:.9rem;text-decoration:none;white-space:nowrap}.more:hover{text-decoration:underline}
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g6{grid-template-columns:repeat(6,1fr)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:24px;box-shadow:var(--shadow-sm);transition:all .2s ease;text-decoration:none;color:var(--text);display:block}
+a.card:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:var(--accent)}
+.card p{margin:8px 0 0;color:var(--text2);font-size:.9375rem}
+.ic{width:44px;height:44px;border-radius:var(--radius-sm);background:#FFF1E0;color:#B35A00;display:grid;place-items:center;margin-bottom:14px}
+:root[data-theme="dark"] .ic{color:var(--link)}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--surface),var(--alt));padding:56px 0;border-top:5px solid var(--accent);border-bottom:1px solid var(--border)}
+.hero .container{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;min-height:380px}
+.tag{display:inline-block;border-left:4px solid var(--accent);padding:2px 12px;font-size:.875rem;font-weight:600;color:var(--text2);margin-bottom:16px}
+.hero p{font-size:1.0625rem;color:var(--text2);max-width:56ch;margin:16px 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.ph{background:repeating-linear-gradient(45deg,var(--alt),var(--alt) 12px,var(--surface) 12px,var(--surface) 24px);border:1px solid var(--border);border-radius:var(--radius-md);display:grid;place-items:center;color:var(--muted);font-size:.8125rem;text-align:center;padding:12px}
+.hero .ph{aspect-ratio:4/3;border-bottom:4px solid var(--accent)}
+/* quick */
+.quick{margin-top:-1px;padding:40px 0;background:var(--bg)}
+.q{display:flex;flex-direction:column;padding:18px}.q h3{font-size:1rem}.q p{font-size:.8125rem}.q .arr{margin-top:auto;padding-top:10px;color:var(--primary)}
+/* leadership */
+.lead{display:grid;grid-template-columns:320px 1fr;gap:40px;align-items:start}
+.lead .ph{aspect-ratio:4/5}
+.desig{color:var(--accent);font-weight:600;margin:4px 0 16px;filter:brightness(.85)}
+/* news */
+.news{display:grid;grid-template-columns:1.1fr 1fr;gap:24px}
+.feat .ph{aspect-ratio:16/9;margin-bottom:16px}
+.cat{display:inline-block;font-size:.75rem;font-weight:600;background:var(--alt);color:var(--text2);padding:2px 10px;border-radius:99px;border:1px solid var(--border)}
+.list{list-style:none;margin:0;padding:0}
+.item{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--border)}
+.date{width:60px;flex:none;text-align:center;border:1px solid var(--border);border-top:4px solid var(--primary);border-radius:var(--radius-sm);background:var(--surface);padding:4px 0;line-height:1.2;align-self:flex-start}
+.date b{display:block;font-size:1.25rem;color:var(--primary)}.date span{font-size:.75rem;color:var(--text2)}
+:root[data-theme="dark"] .date b{color:var(--link)}
+.item h3{font-size:1rem;margin:4px 0}.item p{margin:0;font-size:.875rem;color:var(--text2)}
+/* notices */
+.notice{display:flex;align-items:center;gap:14px;padding:14px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);transition:background .2s}
+.notice:hover{background:var(--alt)}
+.notice .t{flex:1}.notice small{display:block;color:var(--muted);font-size:.8125rem}
+.pdf{font-size:.6875rem;font-weight:700;color:var(--danger,#C62828);border:1px solid currentColor;border-radius:3px;padding:1px 6px}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);overflow:hidden}
+.panel>h3{padding:14px 16px;background:var(--alt);border-bottom:1px solid var(--border);font-size:1.0625rem}
+/* press */
+.press article{padding:20px 0;border-bottom:1px solid var(--border);display:grid;grid-template-columns:130px 1fr;gap:20px}
+.press time{font-weight:600;color:var(--text2);font-size:.875rem}
+.press h3{font-size:1.125rem}.press p{margin:6px 0;color:var(--text2)}.press small{color:var(--muted)}
+/* gallery */
+.gal{grid-template-columns:repeat(4,1fr)}
+.gi{position:relative;aspect-ratio:16/9;border-radius:var(--radius-md);overflow:hidden}
+.gi .ph{height:100%;border-radius:0}
+.gi figcaption{position:absolute;inset:auto 0 0 0;background:rgba(8,77,33,.9);color:#fff;padding:8px 12px;font-size:.8125rem;opacity:0;transition:opacity .2s}
+.gi:hover figcaption,.gi:focus-within figcaption{opacity:1}
+/* docs */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.tab{border:1px solid var(--border);background:var(--surface);color:var(--text);padding:8px 16px;border-radius:99px;font:600 .875rem inherit;font-family:inherit;cursor:pointer}
+.tab[aria-selected=true]{background:var(--primary);color:#fff;border-color:var(--primary)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:640px;background:var(--surface)}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--border);font-size:.9rem}
+th{background:var(--alt);font-size:.8125rem;color:var(--text2)}
+td a.btn{padding:6px 12px;font-size:.8125rem}
+/* stats */
+.stats{background:var(--primary);color:#fff;padding:48px 0}
+.stats .grid{grid-template-columns:repeat(4,1fr);text-align:center}
+.stats b{display:block;font-size:2.5rem;line-height:1.1;color:#FFB366}.stats span{font-size:.9rem;opacity:.9}
+.stats .grid>div+div{border-left:1px solid rgba(255,255,255,.25)}
+/* footer */
+footer{background:var(--primary-dark);color:#DCE5F3;padding:56px 0 0;border-top:4px solid var(--accent)}
+footer .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:12px}
+footer details{border:0}footer summary{list-style:none;cursor:pointer;color:#fff;font-weight:650;margin-bottom:12px}
+footer summary::-webkit-details-marker{display:none}
+footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0;font-size:.9rem}
+footer a{color:#DCE5F3;text-decoration:none}footer a:hover{text-decoration:underline}
+.bottom{margin-top:40px;border-top:1px solid rgba(255,255,255,.2);padding:20px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.8125rem}
+.bottom ul{display:flex;gap:16px;flex-wrap:wrap}
+#top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:var(--radius-sm);border:0;background:var(--accent);color:#000;cursor:pointer;display:none;place-items:center;box-shadow:var(--shadow-md)}
+.hidden{display:none!important}
+.crumb{font-size:.8125rem;color:var(--muted);padding:12px 0}
+/* responsive */
+@media (max-width:1199px){.g6{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:repeat(2,1fr)}.nav a,.nav button.dd{padding:16px 10px;font-size:.8125rem}section{padding:48px 0}.search input{width:160px}}
+@media (max-width:991px){
+.menu-btn{display:inline-flex;align-items:center;gap:8px;color:#fff;background:none;border:0;padding:14px 0;font:600 .9rem inherit;font-family:inherit;cursor:pointer}
+.nav ul{display:none;flex-direction:column}.nav.open ul{display:flex;animation:fade .2s ease}
+.nav a,.nav button.dd{width:100%;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.15)}
+.sub{position:static;box-shadow:none;border-radius:0;border:0;background:var(--primary-dark)}.sub a{color:#fff}.sub a:hover{background:var(--primary-light)}
+.hero .container,.lead,.news{grid-template-columns:1fr}.lead .ph{max-width:260px}
+.g3{grid-template-columns:repeat(2,1fr)}.stats .grid{grid-template-columns:repeat(2,1fr);gap:28px 0}
+footer .cols{grid-template-columns:repeat(2,1fr)}
+.header .container{flex-wrap:wrap}.search{flex:1}.search input{width:100%}.tools{width:100%}}
+@media (max-width:767px){section{padding:36px 0}.g3,.g2{grid-template-columns:1fr}.g6{grid-template-columns:repeat(2,1fr)}
+.press article{grid-template-columns:1fr;gap:4px}.brand b{font-size:1.0625rem}.emblem{width:52px;height:52px}
+footer .cols{grid-template-columns:1fr;gap:0}footer details{border-bottom:1px solid rgba(255,255,255,.2);padding:14px 0}footer summary{margin:0}footer details[open] summary{margin-bottom:10px}
+.topbar .container{flex-direction:column;align-items:stretch;gap:0;padding:4px 0}.btn{width:100%;justify-content:center}.sh{flex-direction:column;align-items:flex-start}}
+@media (max-width:479px){.g6{grid-template-columns:1fr}.gal{grid-template-columns:1fr}.stats b{font-size:2rem}}
+/* motion layer */
+@keyframes up{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(40px,-30px) scale(1.18)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(242,140,40,.65)}70%{box-shadow:0 0 0 14px rgba(242,140,40,0)}100%{box-shadow:0 0 0 0 rgba(242,140,40,0)}}
+@keyframes bob{50%{transform:translateY(-4px)}}
+@keyframes wig{25%{transform:rotate(-14deg) scale(1.15)}60%{transform:rotate(10deg) scale(1.15)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes pan{50%{background-position:100% 0}}
+@keyframes ring{50%{border-color:var(--accent)}}
+#prog{position:fixed;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent),var(--green));transform-origin:0 0;transform:scaleX(0);z-index:200}
+.ticker{display:flex;background:var(--accent);color:#1b1b1b;font-size:.875rem;font-weight:600;overflow:hidden}
+.tk-l{background:var(--primary-dark);color:#fff;padding:8px 16px;flex:none;position:relative;z-index:1}
+.tk{overflow:hidden;flex:1;display:flex;align-items:center}
+.tk-t{display:flex;white-space:nowrap;animation:mq 34s linear infinite}
+.tk:hover .tk-t{animation-play-state:paused}
+.tk-t span{padding-right:56px}
+.hero{position:relative;overflow:hidden}
+.hero .container{position:relative;z-index:1}
+.blob{position:absolute;border-radius:50%;filter:blur(42px);opacity:.34;pointer-events:none;animation:drift 14s ease-in-out infinite alternate}
+.b1{width:360px;height:360px;background:var(--accent);top:-80px;right:8%}
+.b2{width:300px;height:300px;background:var(--primary-light);bottom:-90px;left:4%;animation-duration:18s}
+.b3{width:200px;height:200px;background:var(--accent);bottom:20%;left:42%;animation-duration:11s;opacity:.22}
+.hero .tag{animation:up .7s .1s both}.hero h1{animation:up .8s .25s both}.hero p{animation:up .8s .4s both}.hero .ctas{animation:up .8s .55s both}
+.hero .ph{animation:up .9s .6s both,float 6s 1.6s ease-in-out infinite}
+.emblem{animation:ring 3s ease-in-out infinite}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:rgba(255,255,255,.38);transform:skewX(-20deg);transition:left .6s ease}
+.btn:hover::after{left:130%}
+.btn.og{animation:pulse 2.4s infinite}
+.card{position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--accent);transition:width .35s ease}
+.card:hover::before{width:100%}
+.q .ic{animation:bob 3s ease-in-out infinite}.g6>.q:nth-child(even) .ic{animation-delay:.5s}
+a.card:hover .ic{animation:wig .6s}
+.q .arr{transition:transform .25s ease}a.card:hover .arr{transform:translateX(8px)}
+.notice{transition:background .2s,padding .25s ease}.notice:hover{padding-left:26px}
+.gi .ph{transition:transform .6s ease}.gi:hover .ph{transform:scale(1.14)}
+.stats{background:linear-gradient(110deg,var(--primary-dark),var(--primary),var(--primary-light),var(--primary));background-size:300% 100%;animation:pan 12s ease infinite}
+.js .rv{opacity:0;transform:translateY(32px) scale(.98);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .sh::after{width:0;transition:width .9s .3s ease}.js .sh.seen::after{width:80px}
+@media (prefers-reduced-motion:reduce){*,::before,::after{animation:none!important}.blob{display:none}.tk-t{white-space:normal}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+<symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></symbol>
+<symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21a2 2 0 0 0 4 0"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 17v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3l2 5-2 1a12 12 0 0 0 6 6l1-2 5 2z"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><path d="M3 11v3a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM16 9a4 4 0 0 1 0 6"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-4 3-6 7-6s7 2 7 6M17 4.5a3.5 3.5 0 0 1 0 7M22 20c0-3-1.5-5-4-5.5"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16zM14 6l4 4"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z"/></symbol>
+<symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+</defs></svg>
+
+<a class="skip" href="#main" data-i="skip">Skip to main content</a>
+
+<div class="topbar"><div class="container">
+<span data-i="org">Tentultala Sarada Computer · A Non-Governmental Organisation</span>
+<ul aria-label="Accessibility tools">
+<li><a href="#main" data-i="skip2">Skip to Main Content</a></li>
+<li><a href="#access" data-i="acc">Accessibility</a></li>
+<li><button data-lang="en" aria-pressed="true">English</button> | <button data-lang="bn" aria-pressed="false" lang="bn">বাংলা</button></li>
+<li><span aria-hidden="true">Text size:</span> <button data-fs="-1" aria-label="Decrease text size">A-</button><button data-fs="0" aria-label="Normal text size">A</button><button data-fs="1" aria-label="Increase text size">A+</button></li>
+</ul></div></div>
+
+<header class="header"><div class="container">
+<a class="brand" href="#">
+<div class="emblem" role="img" aria-label="Emblem placeholder" data-img="logo">[ EMBLEM<br>PLACEHOLDER ]</div>
+<div><b>Tentultala Sarada Computer</b><span data-i="tag">Official Public Information Portal · Computer &amp; Science Education</span></div></a>
+<div class="tools">
+<form class="search" role="search" id="sf"><label class="hidden" for="q">Search</label>
+<input id="q" type="search" placeholder="Search the portal..." data-ph="Search the portal..." autocomplete="off">
+<button type="reset" aria-label="Clear search"><svg class="icon"><use href="#i-x"/></svg></button>
+<button class="go" type="submit" aria-label="Search"><svg class="icon"><use href="#i-search"/></svg></button></form>
+</div></div></header>
+
+<nav class="nav" id="nav" aria-label="Main"><div class="container">
+<button class="menu-btn" id="mb" aria-expanded="false" aria-controls="nl"><svg class="icon"><use href="#i-menu"/></svg> Menu</button>
+<ul id="nl">
+<li><a class="active" href="#" aria-current="page" data-i="n1">Home</a></li>
+<li class="has-sub"><button class="dd" aria-expanded="false"><span data-i="n2">About</span><svg class="icon" style="width:14px;height:14px"><use href="#i-down"/></svg></button>
+<div class="sub"><a href="#about" data-i="s1">Our Mission</a><a href="#leadership" data-i="s2">Leadership</a><a href="#stats" data-i="s3">At a Glance</a></div></li>
+<li><a href="#leadership" data-i="n3">Leadership</a></li>
+<li class="has-sub"><button class="dd" aria-expanded="false"><span data-i="n4">Programmes</span><svg class="icon" style="width:14px;height:14px"><use href="#i-down"/></svg></button>
+<div class="sub"><a href="#initiatives" data-i="s4">Courses</a><a href="#services" data-i="s5">Student Services</a></div></li>
+<li><a href="#news" data-i="n5">News &amp; Updates</a></li>
+<li><a href="#gallery" data-i="n6">Media</a></li>
+<li><a href="#documents" data-i="n7">Documents</a></li>
+<li><a href="#contact" data-i="n8">Contact</a></li>
+</ul></div></nav>
+
+<div id="prog" aria-hidden="true"></div>
+<div class="ticker" aria-label="Latest updates"><span class="tk-l">Latest</span><div class="tk"><div class="tk-t" aria-hidden="true"></div></div></div>
+<main id="main">
+<section class="hero" style="padding:56px 0"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><div class="container">
+<div><span class="tag" data-i="hl">Official portal</span>
+<h1 data-i="h1">Digital skills and science education for every learner</h1>
+<p data-i="hp">Official information, courses, notices and public updates from Tentultala Sarada Computer, a community education NGO.</p>
+<div class="ctas"><a class="btn og" href="#initiatives" data-i="c1">Explore Courses</a><a class="btn sec" href="#news" data-i="c2">View Latest Updates</a></div></div>
+<div class="ph" role="img" aria-label="Institutional image placeholder" data-img="hero">[ INSTITUTIONAL IMAGE PLACEHOLDER<br>Classroom or centre photo ]</div>
+</div></section>
+
+<div class="quick"><div class="container grid g6" id="quick"></div></div>
+
+<section class="alt" id="about"><div class="container">
+<div class="sh"><h2 id="leadership" data-i="h2l">Leadership</h2></div>
+<div class="lead"><div class="ph" role="img" aria-label="Portrait placeholder" data-img="portrait">[ PORTRAIT<br>PLACEHOLDER ]</div>
+<div><h3 style="font-size:1.5rem">Name of Director</h3><p class="desig">Founder &amp; Director</p>
+<p data-i="lp">The centre was founded to bring computer literacy and sound science and mathematics teaching to learners who might otherwise go without it. Classes are practical, affordable and open to all.</p>
+<p>Replace this placeholder text with the director’s message and biography.</p>
+<a class="btn sec" href="#contact" data-i="rm">Read More</a></div></div></div></section>
+
+<section id="initiatives"><div class="container">
+<div class="sh"><h2 data-i="h2i">Key Initiatives</h2></div>
+<div class="grid g3" id="ini"></div></div></section>
+
+<section class="alt" id="news"><div class="container">
+<div class="sh"><h2 data-i="h2n">News &amp; Updates</h2><a class="more" href="#">View All News →</a></div>
+<div class="news">
+<article class="card feat"><div class="ph" role="img" aria-label="News image placeholder" data-img="news">[ NEWS IMAGE ]</div><span class="cat">Announcement</span>
+<h3 style="margin:10px 0">New batch of Basic Computer Course opens for enrolment</h3>
+<p>Admissions are open for the January session. Classes run on weekdays and weekends, with a separate evening batch for working learners.</p><p><a class="more" href="#">Read More →</a></p></article>
+<ul class="list" id="nl2"></ul></div></div></section>
+
+<section id="notices"><div class="container"><div class="grid g2" style="align-items:start">
+<div class="panel"><h3>Latest Notifications</h3><div id="nots"></div><p style="padding:12px 16px;margin:0"><a class="more" href="#">View All Notifications →</a></p></div>
+<div class="press"><div class="sh" style="margin-bottom:0"><h2 style="font-size:1.5rem">Press Releases</h2></div>
+<article><time>21 Nov 2026</time><div><h3>Centre completes five years of free digital literacy classes</h3><p>A summary of learners reached and community partnerships formed.</p><small>Office of the Director · <a href="#">Read More</a></small></div></article>
+<article><time>02 Nov 2026</time><div><h3>Science and maths support classes extended to class 10</h3><p>Weekend sessions cover the full syllabus with practice papers.</p><small>Academics · <a href="#">Read More</a></small></div></article>
+<article><time>14 Oct 2026</time><div><h3>Volunteer instructor programme launched</h3><p>Graduates are invited to teach alongside senior faculty.</p><small>Outreach · <a href="#">Read More</a></small></div></article></div>
+</div></div></section>
+
+<section class="alt" id="gallery"><div class="container">
+<div class="sh"><h2>Photo Gallery</h2><a class="more" href="#">View Video Gallery →</a></div>
+<div class="grid gal" id="gal"></div></div></section>
+
+<section id="documents"><div class="container">
+<div class="sh"><h2 data-i="h2d">Documents &amp; Downloads</h2></div>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="panel scroll"><table><thead><tr><th>Document</th><th>Department</th><th>Date</th><th>Type</th><th>Size</th><th><span class="hidden">Action</span></th></tr></thead><tbody id="docs"></tbody></table></div></div></section>
+
+<section class="stats" id="stats" style="padding:48px 0"><div class="container grid">
+<div><b>1000+</b><span>Learners Taught</span></div><div><b>12</b><span>Courses Offered</span></div><div><b>100+</b><span>Public Documents</span></div><div><b>5 yrs</b><span>Community Service</span></div></div></section>
+
+<section id="services"><div class="container">
+<div class="sh"><h2 data-i="h2s">Student Services</h2></div>
+<div class="grid g3" id="svc"></div></div></section>
+
+<section class="alt" id="access"><div class="container">
+<div class="sh"><h2 data-i="acc">Accessibility</h2></div>
+<p style="max-width:70ch">This portal supports keyboard navigation, a skip link, adjustable text size, English and Bengali content, high-contrast colours and reduced-motion preferences. Use <b>Tab</b> to move between links and <b>Enter</b> to open menus.</p></div></section>
+</main>
+
+<footer id="contact"><div class="container">
+<div class="cols">
+<details open><summary>About</summary><ul><li><a href="#about">About Portal</a></li><li><a href="#leadership">Leadership</a></li><li><a href="#initiatives">Courses</a></li></ul></details>
+<details open><summary>Information</summary><ul><li><a href="#news">News</a></li><li><a href="#notices">Notifications</a></li><li><a href="#documents">Documents</a></li></ul></details>
+<details open><summary>Services</summary><ul><li><a href="#services">Student Services</a></li><li><a href="#initiatives">Courses</a></li><li><a href="#services">Grievances</a></li></ul></details>
+<details open><summary>Contact</summary><ul><li>Tentultala, Durgapur, West Bengal</li><li>Phone: +91 00000 00000</li><li>Email: info@example.org</li><li>Office hours: Mon–Sat, 10:00–17:00</li></ul></details>
+</div>
+<div class="bottom"><span>© 2026 Tentultala Sarada Computer. All Rights Reserved.</span>
+<ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Disclaimer</a></li><li><a href="#access">Accessibility</a></li><li><a href="#">Sitemap</a></li><li><a href="#">Terms of Use</a></li></ul></div>
+<p style="font-size:.75rem;opacity:.8;padding-bottom:20px;margin:0">Designed &amp; developed for official digital communication. This is an NGO portal and is not an official website of the Government of West Bengal.</p>
+</div></footer>
+<button id="top" aria-label="Back to top"><svg class="icon" style="transform:rotate(-90deg)"><use href="#i-arrow"/></svg></button>
+
+<script src="images/images.js"></script>
+<script>
+(function(){
+var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
+function ic(n){return '<svg class="icon" aria-hidden="true"><use href="#i-'+n+'"/></svg>'}
+var quick=[["cap","Courses","Computer, science and maths","#initiatives"],["users","Student Services","Apply, track, get help","#services"],["bell","Notifications","Latest official notices","#notices"],["file","Documents","Forms, circulars, reports","#documents"],["mic","Press Releases","Official statements","#notices"],["phone","Contact","Address and helpline","#contact"]];
+$('#quick').innerHTML=quick.map(function(q){return '<a class="card q" href="'+q[3]+'"><div class="ic">'+ic(q[0])+'</div><h3>'+q[1]+'</h3><p>'+q[2]+'</p><span class="arr">'+ic('arrow')+'</span></a>'}).join('');
+var ini=[["monitor","Digital Literacy","Basic computer operation, typing, internet and email for beginners."],["edit","Science &amp; Maths","Classroom support for students up to class 10."],["cap","Programming Basics","Introductory Python, HTML and CSS with hands-on projects."],["brief","Job-Ready Skills","Office tools, data entry and online form filling."],["users","Teacher Training","Short workshops for volunteers and community instructors."],["heart","Community Outreach","Free sessions for local schools and self-help groups."]];
+$('#ini').innerHTML=ini.map(function(c,i){return '<a class="card" href="#"><div class="ic">'+ic(c[0])+'</div><h3>'+c[1]+'</h3><p>'+c[2]+'</p><p><span class="more">Learn More →</span></p></a>'}).join('');
+var news=[["29","NOV","Announcement","Admissions open for January session","Registration closes on 15 December. Bring a photo ID and one passport photograph."],["24","NOV","Event","Annual science and computer exhibition","Students will present projects at the centre on the first Saturday of December."],["18","NOV","Notice","Revised class timetable","Weekend batches shift by 30 minutes from next week."],["09","NOV","Update","New lab systems installed","Twelve additional workstations are now available for practice hours."]];
+$('#nl2').innerHTML=news.map(function(n){return '<li class="item searchable"><div class="date"><b>'+n[0]+'</b><span>'+n[1]+' 2026</span></div><div><span class="cat">'+n[2]+'</span><h3>'+n[3]+'</h3><p>'+n[4]+'</p><a class="more" href="#">Read More →</a></div></li>'}).join('');
+var nots=[["Admission notice for January 2026–27 session","29 Nov 2026","Admissions"],["Fee structure for advanced courses","20 Nov 2026","Accounts"],["Holiday schedule for December","12 Nov 2026","Administration"],["Examination datesheet: Basic Computer Course","05 Nov 2026","Examinations"],["Guidelines for lab usage","28 Oct 2026","Academics"]];
+$('#nots').innerHTML=nots.map(function(n){return '<a class="notice searchable" href="#">'+ic('file')+'<span class="t">'+n[0]+'<small>'+n[1]+' · '+n[2]+'</small></span><span class="pdf">PDF</span></a>'}).join('');
+var gal=(window.SITE_IMAGES&&SITE_IMAGES.gallery)||[];
+$('#gal').innerHTML=gal.map(function(g){return '<figure class="gi" style="margin:0" tabindex="0"><div class="ph" data-file="'+g.file+'" role="img" aria-label="'+g.title+'">[ '+g.title+' ]</div><figcaption>'+g.title+' · '+g.date+'</figcaption></figure>'}).join('');
+var svc=[["edit","Apply Online","Submit an admission application."],["monitor","Track Application","Check the status of your application."],["dl","Download Forms","Admission, ID card and certificate forms."],["bell","Public Grievances","Raise a concern with the centre."],["users","Important Contacts","Teachers and office numbers."],["phone","Helpline","Call during office hours for help."]];
+$('#svc').innerHTML=svc.map(function(s){return '<a class="card" href="#"><div class="ic">'+ic(s[0])+'</div><h3>'+s[1]+'</h3><p>'+s[2]+'</p></a>'}).join('');
+var cats={"Orders":[["Centre guidelines 2026","Administration","01 Nov 2026","PDF","240 KB"],["Faculty appointment order","Administration","15 Sep 2026","PDF","180 KB"]],"Notifications":[["Admission notice 2026–27","Admissions","29 Nov 2026","PDF","310 KB"],["Holiday schedule","Administration","12 Nov 2026","PDF","120 KB"]],"Circulars":[["Lab usage circular","Academics","28 Oct 2026","PDF","95 KB"]],"Reports":[["Annual report 2025–26","Office of the Director","30 Jun 2026","PDF","2.4 MB"]],"Publications":[["Course handbook","Academics","10 Aug 2026","PDF","1.8 MB"]],"Forms":[["Admission form","Admissions","01 Nov 2026","PDF","150 KB"],["Certificate request form","Examinations","01 Nov 2026","DOCX","60 KB"]]};
+var cur="Orders";
+function renderDocs(){$('#tabs').innerHTML=Object.keys(cats).map(function(k){return '<button class="tab" role="tab" aria-selected="'+(k===cur)+'" data-c="'+k+'">'+k+'</button>'}).join('');
+$('#docs').innerHTML=cats[cur].map(function(d){return '<tr class="searchable"><td>'+d[0]+'</td><td>'+d[1]+'</td><td>'+d[2]+'</td><td><span class="pdf">'+d[3]+'</span></td><td>'+d[4]+'</td><td><a class="btn" href="#" aria-label="Download '+d[0]+'">'+ic('dl')+'Download</a></td></tr>'}).join('')}
+renderDocs();
+$('#tabs').addEventListener('click',function(e){var b=e.target.closest('.tab');if(b){cur=b.dataset.c;renderDocs()}});
+/* nav */
+var nav=$('#nav'),mb=$('#mb');
+mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+$$('.has-sub').forEach(function(li){var b=$('.dd',li);
+b.addEventListener('click',function(e){e.stopPropagation();var o=!li.classList.contains('open');$$('.has-sub').forEach(function(x){x.classList.remove('open');$('.dd',x).setAttribute('aria-expanded',false)});li.classList.toggle('open',o);b.setAttribute('aria-expanded',o)});
+if(matchMedia('(hover:hover) and (min-width:992px)').matches){li.addEventListener('mouseenter',function(){li.classList.add('open')});li.addEventListener('mouseleave',function(){li.classList.remove('open')})}});
+document.addEventListener('click',function(){$$('.has-sub').forEach(function(x){x.classList.remove('open')})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')$$('.has-sub').forEach(function(x){x.classList.remove('open');$('.dd',x).setAttribute('aria-expanded',false)})});
+$$('#nl a[href^="#"]').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open')})});
+/* search: filters news, notices and documents */
+var q=$('#q');function filt(){var v=q.value.trim().toLowerCase();$$('.searchable').forEach(function(el){el.classList.toggle('hidden',v&&el.textContent.toLowerCase().indexOf(v)<0)})}
+$('#sf').addEventListener('submit',function(e){e.preventDefault();filt()});q.addEventListener('input',filt);$('#sf').addEventListener('reset',function(){setTimeout(filt,0)});
+/* font size */
+var fs=100;$$('[data-fs]').forEach(function(b){b.addEventListener('click',function(){var d=+b.dataset.fs;fs=d===0?100:Math.max(85,Math.min(130,fs+d*10));document.documentElement.style.fontSize=fs+'%'})});
+/* language */
+var bn={skip:"মূল বিষয়বস্তুতে যান",skip2:"মূল বিষয়বস্তুতে যান",acc:"অ্যাক্সেসিবিলিটি",org:"তেঁতুলতলা সারদা কম্পিউটার · একটি বেসরকারি সংস্থা",tag:"সরকারি নয় এমন তথ্য পোর্টাল · কম্পিউটার ও বিজ্ঞান শিক্ষা",n1:"হোম",n2:"পরিচিতি",n3:"নেতৃত্ব",n4:"কর্মসূচি",n5:"সংবাদ ও হালনাগাদ",n6:"মিডিয়া",n7:"নথি",n8:"যোগাযোগ",s1:"আমাদের লক্ষ্য",s2:"নেতৃত্ব",s3:"এক নজরে",s4:"কোর্স",s5:"শিক্ষার্থী পরিষেবা",hl:"অফিসিয়াল পোর্টাল",h1:"প্রতিটি শিক্ষার্থীর জন্য ডিজিটাল দক্ষতা ও বিজ্ঞান শিক্ষা",hp:"তেঁতুলতলা সারদা কম্পিউটারের কোর্স, বিজ্ঞপ্তি ও জনসাধারণের জন্য হালনাগাদ তথ্য।",c1:"কোর্স দেখুন",c2:"সাম্প্রতিক খবর",h2l:"নেতৃত্ব",lp:"কম্পিউটার সাক্ষরতা এবং বিজ্ঞান ও গণিতের মানসম্মত শিক্ষা সবার কাছে পৌঁছে দিতেই এই কেন্দ্রের যাত্রা।",rm:"আরও পড়ুন",h2i:"প্রধান উদ্যোগ",h2n:"সংবাদ ও হালনাগাদ",h2d:"নথি ও ডাউনলোড",h2s:"শিক্ষার্থী পরিষেবা"};
+var en={};$$('[data-i]').forEach(function(el){en[el.dataset.i+'|'+$$('[data-i]').indexOf(el)]=el.innerHTML});
+var els=$$('[data-i]'),orig=els.map(function(e){return e.innerHTML});
+$$('[data-lang]').forEach(function(b){b.addEventListener('click',function(){var l=b.dataset.lang;document.documentElement.lang=l;
+$$('[data-lang]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+els.forEach(function(e,i){e.innerHTML=l==='bn'&&bn[e.dataset.i]?bn[e.dataset.i]:orig[i]});
+q.placeholder=l==='bn'?'পোর্টালে খুঁজুন...':q.dataset.ph})});
+/* back to top */
+var t=$('#top');addEventListener('scroll',function(){t.style.display=scrollY>500?'grid':'none'},{passive:true});
+t.addEventListener('click',function(){scrollTo({top:0})});
+/* motion */
+document.documentElement.classList.add('js');
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,hasIO='IntersectionObserver' in window;
+var tk=news.map(function(n){return '<span>● '+n[3]+' ('+n[0]+' '+n[1]+')</span>'}).join('');$('.tk-t').innerHTML=tk+tk;
+var sel='.card,.item,.notice,.press article,.gi,.sh,.lead>*,.stats .grid>div,.panel';
+if(!rm&&hasIO){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;io.unobserve(el);el.classList.add('in');if(el.classList.contains('sh'))el.classList.add('seen');setTimeout(function(){el.classList.remove('rv','in');el.style.transitionDelay=''},1500)})},{threshold:.12});
+$$(sel).forEach(function(el){var i=[].indexOf.call(el.parentNode.children,el);el.style.transitionDelay=Math.min(i,6)*90+'ms';el.classList.add('rv');io.observe(el)})}
+else $$('.sh').forEach(function(s){s.classList.add('seen')});
+$$('.stats b').forEach(function(b){var m=b.textContent.match(/^(\d+)(.*)$/);if(!m||rm||!hasIO)return;var end=+m[1],suf=m[2];b.textContent='0'+suf;
+var o=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;o.disconnect();var s=performance.now();(function f(t){var p=Math.min((t-s)/1600,1);b.textContent=Math.round(end*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(f)})(s)},{threshold:.5});o.observe(b)});
+var pg=$('#prog'),bl=$$('.blob');
+addEventListener('scroll',function(){var h=document.documentElement.scrollHeight-innerHeight;pg.style.transform='scaleX('+(h>0?Math.min(scrollY/h,1):0)+')';if(!rm)bl.forEach(function(b,i){b.style.translate='0 '+Math.round(scrollY*(.1+i*.06))+'px'})},{passive:true});
+/* images folder */
+var SI=window.SITE_IMAGES||{};
+function fill(p,file,alt){if(!file)return;var im=new Image();im.onload=function(){p.innerHTML='';p.style.cssText+=';padding:0;overflow:hidden;background:none;border:0';im.alt=alt||'';im.loading='lazy';im.style.cssText='width:100%;height:100%;display:block;object-fit:'+(p.dataset.img==='logo'?'contain':'cover');p.appendChild(im)};im.src='images/'+file}
+$$('[data-img]').forEach(function(p){fill(p,SI[p.dataset.img],p.getAttribute('aria-label'))});
+$$('[data-file]').forEach(function(p){fill(p,p.dataset.file,p.getAttribute('aria-label'))});
+})();
+</script>
+</body>
+</html>
